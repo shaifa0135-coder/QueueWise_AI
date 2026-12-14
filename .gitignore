@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+data/queuewise.db
+
+QueueWise_AI_V9_1_Final_Backup/
+dashboard/app_v9_1_backup.py
+dashboard/app (2).py
+dashboard/app (3).py
+dashboard/app (copy).py
+dashboard/app copy.py
+dashboard/app_backup*.py
+dashboard/app_before_planB_stage1.py
+dashboard/app_v*_backup.py
+src/copy evaluate.py

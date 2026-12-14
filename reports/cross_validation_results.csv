@@ -1,0 +1,4 @@
+Model,CV Folds,CV MAE Mean,CV MAE Std,CV RMSE Mean,CV RMSE Std,CV R2 Mean,CV R2 Std
+Linear Regression,5,20.45,1.65,28.29,3.22,0.7037,0.0076
+Decision Tree,5,10.3,0.96,15.21,1.52,0.9141,0.0044
+Random Forest,5,3.97,0.5,6.31,1.26,0.9852,0.0035
